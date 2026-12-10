@@ -25,7 +25,7 @@ bool USkillSlot::GetAbilityCoolDown()
     FGameplayAbilitySpec* Spec = ASC->FindAbilitySpecFromClass(AbilityClass);
     if (!Spec || !Spec->Ability)
     {
-        UE_LOG(LogTemp,Warning,TEXT("没获得Spec"));
+        // UE_LOG(LogTemp,Warning,TEXT("没获得Spec"));
         return false;
     }
 
